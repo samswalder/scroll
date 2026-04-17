@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcuserdatad/
+*.xcuserstate
+xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager (Package.resolved IS committed — we want pinned deps)
+.swiftpm/
+.build/
+Packages/
+
+# Firebase — secrets not committed; see FIREBASE_SETUP.md
+GoogleService-Info.plist
+
+# IDE
+.idea/
+.vscode/
